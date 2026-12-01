@@ -13,7 +13,7 @@
 ## 特性
 
 - **跨平台**：Linux amd64、macOS arm64/amd64、Windows amd64
-- **多 Python 版本**：支持 Python 3.7 – 3.13 (CPython)
+- **多 Python 版本**：支持 Python 3.11 – 3.13 (CPython)
 - **多 API 版本**：内置 CTP 6.3.13 – 6.7.7，默认使用 6.7.7
 - **GBK→UTF-8 自动转换**：CTP 返回的 GBK 编码字符串自动转为 UTF-8
 - **SWIG Director 模式**：支持 Python 继承回调类（`CThostFtdcMdSpi` / `CThostFtdcTraderSpi`）

@@ -13,7 +13,7 @@ Python bindings for the official CTP (Comprehensive Transaction Platform) C++ AP
 ## Features
 
 - **Cross-platform**: Linux amd64, macOS arm64/amd64, Windows amd64
-- **Multi-version Python**: Python 3.7 – 3.13 (CPython)
+- **Multi-version Python**: Python 3.11 – 3.13 (CPython)
 - **Multi-version API**: Built-in CTP 6.3.13 – 6.7.7, default 6.7.7
 - **Auto GBK→UTF-8**: CTP returns GBK-encoded strings; automatically converted to UTF-8
 - **SWIG Director pattern**: Subclass `CThostFtdcMdSpi` / `CThostFtdcTraderSpi` in Python
