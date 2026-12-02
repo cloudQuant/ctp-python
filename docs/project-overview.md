@@ -8,7 +8,7 @@
 
 ctp-python 是上海期货交易所（SHFE）官方 CTP（综合交易平台）C++ API 的 Python 绑定。使用 SWIG 自动生成 C++ 原生库的 Python 封装，使 Python 开发者能够构建中国期货市场的自动化交易系统。
 
-支持 **Linux**、**macOS** 和 **Windows** 平台，通过 PyPI 提供 Python 3.7–3.13 的预编译安装包。
+支持 **Linux**、**macOS** 和 **Windows** 平台，通过 PyPI 提供 Python 3.11–3.13 的预编译安装包。
 
 ## 核心特性
 
@@ -22,7 +22,7 @@ ctp-python 是上海期货交易所（SHFE）官方 CTP（综合交易平台）C
 
 | 分类 | 技术 | 版本 | 说明 |
 |------|------|------|------|
-| 编程语言 | Python | 3.7–3.13 | 仅支持 CPython |
+| 编程语言 | Python | 3.11–3.13 | 仅支持 CPython |
 | 原生 API | CTP C++ SDK | 6.7.7（默认） | 支持多版本 |
 | 绑定工具 | SWIG | 最新版 | 生成 C++ 封装代码 |
 | 构建系统 | setuptools | - | `setup.py` 自定义 `BuildPy` 命令 |

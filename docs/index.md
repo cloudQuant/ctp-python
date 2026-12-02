@@ -9,7 +9,7 @@
 
 - **包名:** `ctp-python`
 - **CTP API 版本:** 6.7.7
-- **支持 Python:** 3.7–3.13 (CPython)
+- **支持 Python:** 3.11–3.13 (CPython)
 - **支持平台:** Linux amd64, macOS arm64/amd64, Windows amd64
 - **入口:** `import ctp`
 - **安装:** `pip install ctp-python`

@@ -6,7 +6,7 @@
 
 | 依赖 | 说明 |
 |------|------|
-| Python | 3.7–3.13（仅 CPython） |
+| Python | 3.11–3.13（仅 CPython） |
 | SWIG | 最新版（仅从源码构建时需要） |
 | C++ 编译器 | GCC/G++（Linux）、Xcode 命令行工具（macOS）、MSVC Build Tools（Windows） |
 | libiconv | 仅 Windows 需要（通过 conda 安装） |
@@ -37,7 +37,7 @@ conda install -c conda-forge swig libiconv
 pip install ctp-python
 ```
 
-预编译安装包支持 Python 3.7–3.13，平台：Linux amd64、macOS arm64/amd64、Windows amd64。
+预编译安装包支持 Python 3.11–3.13，平台：Linux amd64、macOS arm64/amd64、Windows amd64。
 
 ## 从源码构建
 

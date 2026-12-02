@@ -143,8 +143,8 @@ api/
 GitHub Actions 工作流 (`.github/workflows/build_wheels.yml`)：
 
 - **触发方式**：手动触发 (`workflow_dispatch`)
-- **Unix 构建**：`cibuildwheel` 在 ubuntu-latest 和 macos-latest 上构建 Python 3.7–3.13
-- **Windows 构建**：Conda 环境 + `libiconv`，Python 3.7–3.13
+- **Unix 构建**：`cibuildwheel` 在 ubuntu-latest 和 macos-latest 上构建 Python 3.11–3.13
+- **Windows 构建**：Conda 环境 + `libiconv`，Python 3.11–3.13
 - **macOS**：同时构建 x86_64 和 arm64 架构
 - **产出**：Wheel 安装包上传至 PyPI
 
